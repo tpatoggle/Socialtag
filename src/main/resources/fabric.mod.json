@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "socialtag",
+	"version": "${version}",
+	"name": "SocialTag",
+	"description": "Display an interactive social media card on your inventory screen.",
+	"authors": [
+		"Your Name"
+	],
+	"contact": {
+		"homepage": "https://github.com/yourusername/socialtag",
+		"sources": "https://github.com/yourusername/socialtag",
+		"issues": "https://github.com/yourusername/socialtag/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/socialtag/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.socialtag.SocialTagClient"
+		],
+		"modmenu": [
+			"com.socialtag.config.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"socialtag.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.5",
+		"minecraft": "1.21.1",
+		"fabric-api": "*"
+	}
+}

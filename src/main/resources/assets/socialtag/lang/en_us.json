@@ -1,0 +1,20 @@
+{
+	"text.socialtag.title": "SocialTag",
+	"text.socialtag.platform": "Platform",
+	"text.socialtag.username": "Username",
+	"text.socialtag.position_x": "Position X",
+	"text.socialtag.position_y": "Position Y",
+	"text.socialtag.scale": "Scale",
+	"text.socialtag.enabled": "Enable Social Card",
+	"text.socialtag.hide_while_streaming": "Hide While Streaming",
+	"text.socialtag.reset_position": "Reset Position",
+	"text.socialtag.preview": "Preview",
+	"text.socialtag.verified": "Verified",
+	"text.socialtag.card_color": "Card Color",
+	"text.socialtag.platform.tiktok": "TikTok",
+	"text.socialtag.platform.youtube": "YouTube",
+	"text.socialtag.platform.twitch": "Twitch",
+	"text.socialtag.platform.discord": "Discord",
+	"text.socialtag.platform.twitter": "X / Twitter",
+	"text.socialtag.drag_hint": "§7Hold §bALT§7 and drag to reposition"
+}
